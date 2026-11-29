@@ -1,7 +1,7 @@
 const projects = [
   {id:'cord', title:'To Sever a Cord', medium:'Narrative game'},
   {id:'chameleon', title:'Chameleon’s Leave', medium:'2D mobile game'},
-  {id:'drawing', tile:'tile.webp?v=2', title:'2D Daily Practice', medium:'Drawing studies'},
+  {id:'drawing', tile:'tile.webp?v=3', title:'2D Daily Practice', medium:'Drawing studies'},
   {id:'model', title:'3D Daily Practice', medium:'3D modeling'}
 ];
 const el = id => document.getElementById(id);
