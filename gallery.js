@@ -1,7 +1,7 @@
 const projects = [
   {id:'cord', title:'To Sever a Cord', medium:'Narrative game'},
   {id:'chameleon', title:'Chameleon’s Leave', medium:'2D mobile game'},
-  {id:'drawing', title:'2D Daily Practice', medium:'Drawing studies'},
+  {id:'drawing', tile:'tile.webp?v=2', title:'2D Daily Practice', medium:'Drawing studies'},
   {id:'model', title:'3D Daily Practice', medium:'3D modeling'}
 ];
 const el = id => document.getElementById(id);
@@ -53,7 +53,7 @@ for (const project of projects) {
   tile.className = 'project-tile';
   tile.dataset.project = project.id;
   tile.setAttribute('aria-label',project.title);
-  tile.innerHTML = '<img src="' + imagePath(project,'tile.webp') + '" alt=""><span class="tile-label" aria-hidden="true">' + project.title + '</span>';
+  tile.innerHTML = '<img src="' + imagePath(project,project.tile || 'tile.webp') + '" alt=""><span class="tile-label" aria-hidden="true">' + project.title + '</span>';
   tile.addEventListener('click',() => choose(project));
   selector.append(tile);
   const li = document.createElement('li');
